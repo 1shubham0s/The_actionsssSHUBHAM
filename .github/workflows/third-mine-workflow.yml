@@ -1,0 +1,10 @@
+name: Shubh 
+on: push
+jobs:
+ mine_is_all_mine:
+   runs-on: ubuntu-latest
+   steps:
+     - name: hiiii github
+       run: echo "hi who are you"
+     - name:  byeeeeeoiioi
+       run: echo "bye bola na "
